@@ -1,0 +1,201 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+    font-family: Arial, sans-serif;
+
+}
+
+body {
+  background-color: #e9ecef; /* Different from board */
+}
+
+
+input[type=number]::-webkit-inner-spin-button, 
+    input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none; 
+     margin: 0; 
+}
+
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+button {
+  padding: 12px 18px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button.circle{
+  font-size: 12px;
+  border-radius: 50%; width: auto;
+  padding: 10px; line-height: 1;
+  width: 12px; height: 12px; display: flex; align-items: center; justify-content: center;
+}
+
+.close-btn {
+  background-color: #f44336;
+  color: white;
+  width: 100%;
+  border-radius: 4px;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.close-btn:hover {
+  background-color: #d32f2f;
+}
+
+h2, h3, h4, p {
+  margin: 0 0 10px 0;
+  font-weight: normal;
+}
+
+ul { margin-top: 0;
+padding: 0;  list-style-type: none;
+}
+
+li {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Floating Action Button */
+button.add-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 16px;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  z-index: 1001;
+}
+
+button.add-button:hover {
+  background-color: #0056b3;
+}
+
+button.add-button:focus {
+  outline: none;
+}
+
+/* Card Styles */
+.card {
+  background-color: white;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.card small {
+  font-size: 12px;
+  color: #999;
+}
+
+.card ul {
+  margin-top: 10px;
+}
+
+.card button {
+  background-color: #28a745;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #218838;
+}
+
+.card button:focus {
+  outline: none;
+}
+
+/* List Styles */
+ul.list {
+  padding-left: 20px;
+  list-style-type: none;
+}
+
+li.list-item {
+  margin: 12px 0;
+}
